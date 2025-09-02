@@ -21,7 +21,6 @@ Este projeto apresenta o **treinamento de um modelo de classificação de imagen
 
 - `Font_Classification_PyTorch.ipynb` : Notebook com o processo completo de pré-processamento, treinamento e avaliação do modelo
 - `README.md` : Documentação do projeto
-- (Opcional) `datasets_sample/` : Pequena amostra do dataset para facilitar execução
 
 ## Principais Etapas
 
@@ -36,3 +35,14 @@ Este projeto apresenta o **treinamento de um modelo de classificação de imagen
 1. Clonar o repositório
 ```bash
 git clone https://github.com/mari-ww/20_Fonts_Classification_PyTorch.git
+```
+
+2. Abrir o notebook Font_Classification_PyTorch.ipynb no Jupyter Notebook ou Google Colab.
+
+3. Instalar as dependências (se necessário):
+```bash
+pip install torch torchvision pandas matplotlib seaborn numpy
+```
+
+## Links Úteis
+Dataset original: [20 Fonts Classification - Kaggle](https://www.kaggle.com/datasets/samoilovmikhail/20-fonts-classification)
